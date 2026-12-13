@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e1",
+    "degree": "MSc in Data Science",
+    "period": "Oct 2025 – Sep 2026",
+    "institution": "Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh",
+    "cgpa": "3.53 / 4.00",
+    "coursework": "Artificial Intelligence and Machine Learning; Deep Learning; Statistical Inference and Modeling; Probability and Statistical Methods; Optimization and Numerical Analysis; High-Dimensional Data Learning and Visualization; Advanced Data Structures and Algorithms; Advanced Programming with Python; Database Management for Data Science; Big Data and Cloud Computing; Mathematics for Data Science.",
+    "details": ""
+  },
+  {
+    "id": "e2",
+    "degree": "Bachelor of Business Administration (BBA), Management and Information Systems",
+    "period": "Jan 2020 – Jul 2025",
+    "institution": "Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh",
+    "cgpa": "3.58 / 4.00",
+    "coursework": "",
+    "details": ""
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "i1",
+    "text": "Human–AI Interaction and Decision-Making"
+  },
+  {
+    "id": "i2",
+    "text": "Human Cognition, Mental Models, and Behaviour"
+  },
+  {
+    "id": "i3",
+    "text": "Explainable and Trustworthy AI"
+  },
+  {
+    "id": "i4",
+    "text": "AI Explanation Design, Quality, and Evaluation"
+  },
+  {
+    "id": "i5",
+    "text": "Trust, Calibrated Reliance, and Human–AI Collaboration"
+  }
+]

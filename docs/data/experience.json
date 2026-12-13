@@ -1,0 +1,26 @@
+[
+  {
+    "id": "x1",
+    "kind": "research",
+    "role": "Research Assistant",
+    "period": "Jan 2023 – Feb 2026",
+    "org": "Department of Business Administration, Shahjalal University of Science and Technology (SUST)",
+    "details": "Collaborated with faculty on research on green supply chain sustainability and organisational practices, contributing to literature reviews, data collection, and analysis.\nDesigned qualitative and quantitative survey instruments, conducted interviews, and maintained research databases.\nAnalysed data using SPSS, Python, and NVivo to develop findings for peer-reviewed publication.\nPrepared research reports, presentations, and data visualisations; coordinated with participants, supervisors, and industry stakeholders while upholding research ethics, confidentiality, and accurate documentation."
+  },
+  {
+    "id": "x2",
+    "kind": "leadership",
+    "role": "United People Global Sustainability Leader of 2024",
+    "period": "2024",
+    "org": "United People Global (UPG), Geneva, Switzerland",
+    "details": "Selected as a youth leader for the UPG Sustainability Leadership Program; facilitated sessions on the UN Sustainable Development Goals, collaboration, and community empowerment.\nMobilised youth and local communities on climate action, sustainability, and inclusive development through workshops, digital storytelling, and social engagement campaigns."
+  },
+  {
+    "id": "x3",
+    "kind": "leadership",
+    "role": "Conference Delegate, 10th International Youth Conference (IYC10)",
+    "period": "New York City, USA",
+    "org": "",
+    "details": "Represented Bangladesh in discussions on the UN Summit of the Future and priorities of the Global South."
+  }
+]

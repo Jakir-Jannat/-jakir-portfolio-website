@@ -1,0 +1,170 @@
+[
+  {
+    "id": "s0_0",
+    "group": "Programming & databases",
+    "name": "Python",
+    "icon": "devicon-python-plain"
+  },
+  {
+    "id": "s0_1",
+    "group": "Programming & databases",
+    "name": "JavaScript",
+    "icon": "devicon-javascript-plain"
+  },
+  {
+    "id": "s0_2",
+    "group": "Programming & databases",
+    "name": "SQL",
+    "icon": "devicon-mysql-plain"
+  },
+  {
+    "id": "s1_0",
+    "group": "Machine learning",
+    "name": "scikit-learn",
+    "icon": "devicon-scikitlearn-plain"
+  },
+  {
+    "id": "s1_1",
+    "group": "Machine learning",
+    "name": "XGBoost",
+    "icon": "fa-solid fa-tree"
+  },
+  {
+    "id": "s1_2",
+    "group": "Machine learning",
+    "name": "LightGBM",
+    "icon": "fa-solid fa-bolt"
+  },
+  {
+    "id": "s1_3",
+    "group": "Machine learning",
+    "name": "TensorFlow",
+    "icon": "devicon-tensorflow-original"
+  },
+  {
+    "id": "s1_4",
+    "group": "Machine learning",
+    "name": "PyTorch",
+    "icon": "devicon-pytorch-original"
+  },
+  {
+    "id": "s1_5",
+    "group": "Machine learning",
+    "name": "Optuna",
+    "icon": "fa-solid fa-sliders"
+  },
+  {
+    "id": "s1_6",
+    "group": "Machine learning",
+    "name": "deep learning",
+    "icon": "fa-solid fa-brain"
+  },
+  {
+    "id": "s2_0",
+    "group": "Explainability & modelling",
+    "name": "SHAP",
+    "icon": "fa-solid fa-magnifying-glass-chart"
+  },
+  {
+    "id": "s2_1",
+    "group": "Explainability & modelling",
+    "name": "predictive modelling",
+    "icon": "fa-solid fa-chart-line"
+  },
+  {
+    "id": "s2_2",
+    "group": "Explainability & modelling",
+    "name": "model calibration and evaluation",
+    "icon": "fa-solid fa-scale-balanced"
+  },
+  {
+    "id": "s2_3",
+    "group": "Explainability & modelling",
+    "name": "statistical analysis",
+    "icon": "fa-solid fa-square-root-variable"
+  },
+  {
+    "id": "s3_0",
+    "group": "Analytics & visualisation",
+    "name": "Power BI",
+    "icon": "fa-solid fa-chart-pie"
+  },
+  {
+    "id": "s3_1",
+    "group": "Analytics & visualisation",
+    "name": "Tableau",
+    "icon": "fa-solid fa-chart-column"
+  },
+  {
+    "id": "s3_2",
+    "group": "Analytics & visualisation",
+    "name": "Excel",
+    "icon": "fa-solid fa-table"
+  },
+  {
+    "id": "s3_3",
+    "group": "Analytics & visualisation",
+    "name": "SPSS",
+    "icon": "fa-solid fa-square-poll-vertical"
+  },
+  {
+    "id": "s3_4",
+    "group": "Analytics & visualisation",
+    "name": "NVivo",
+    "icon": "fa-solid fa-comments"
+  },
+  {
+    "id": "s3_5",
+    "group": "Analytics & visualisation",
+    "name": "Matplotlib",
+    "icon": "devicon-matplotlib-plain"
+  },
+  {
+    "id": "s3_6",
+    "group": "Analytics & visualisation",
+    "name": "Seaborn",
+    "icon": "fa-solid fa-chart-area"
+  },
+  {
+    "id": "s3_7",
+    "group": "Analytics & visualisation",
+    "name": "Streamlit",
+    "icon": "fa-solid fa-display"
+  },
+  {
+    "id": "s3_8",
+    "group": "Analytics & visualisation",
+    "name": "Gradio",
+    "icon": "fa-solid fa-gauge"
+  },
+  {
+    "id": "s4_0",
+    "group": "Research methods",
+    "name": "Literature review",
+    "icon": "fa-solid fa-book-open"
+  },
+  {
+    "id": "s4_1",
+    "group": "Research methods",
+    "name": "survey design",
+    "icon": "fa-solid fa-clipboard-list"
+  },
+  {
+    "id": "s4_2",
+    "group": "Research methods",
+    "name": "interviews",
+    "icon": "fa-solid fa-microphone"
+  },
+  {
+    "id": "s4_3",
+    "group": "Research methods",
+    "name": "qualitative and quantitative analysis",
+    "icon": "fa-solid fa-chart-simple"
+  },
+  {
+    "id": "s4_4",
+    "group": "Research methods",
+    "name": "research reporting",
+    "icon": "fa-solid fa-file-lines"
+  }
+]

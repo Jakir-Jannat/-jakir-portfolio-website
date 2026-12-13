@@ -1,0 +1,41 @@
+[
+  {
+    "id": "p1",
+    "title": "EARTHPULSE AI: Seasonal Climate Trend Detection for Sylhet, Bangladesh",
+    "year": "2026",
+    "status": "NASA Space Apps Challenge",
+    "event": "NASA Space Apps Challenge 2026",
+    "tech": "Python, Streamlit, Plotly, pytest",
+    "repo": "https://github.com/Jakir-Jannat/Earthpulse-ai",
+    "link": "",
+    "image": "",
+    "summary": "A reproducible pipeline on NASA POWER MERRA-2 data that tests whether warming in Sylhet is uniform across the year, with trend tests, change-point checks and an interactive dashboard.",
+    "details": "Built a reproducible pipeline on NASA POWER MERRA-2 monthly 2 m air temperature (2001–2025, one Sylhet grid cell) to test whether warming is uniform across the year, with a data audit (missing-value handling, QC flags, SHA-256 provenance) and 46 automated tests.\nApplied Mann–Kendall and Sen’s slope trend tests with Hamed–Rao autocorrelation correction, Benjamini–Hochberg false-discovery control, and paired-year bootstrap comparisons of monthly and seasonal warming rates; used Pettitt change-point detection as a secondary check.\nDeveloped a Streamlit dashboard with interactive Plotly figures and an auto-generated findings report, and documented limitations (single reanalysis cell, short 25-year record, low statistical power)."
+  },
+  {
+    "id": "p2",
+    "title": "Explainable AI for Telecom Customer Churn Prediction",
+    "year": "2026",
+    "status": "MSc research project",
+    "event": "MSc research project",
+    "tech": "Python, scikit-learn, XGBoost, LightGBM, SHAP, Optuna, Streamlit",
+    "repo": "https://github.com/Jakir-Jannat/explainable-churn-predictor",
+    "link": "",
+    "image": "",
+    "summary": "A leakage-free churn pipeline with Bayesian-optimised XGBoost, calibrated probabilities and SHAP explanations, turned into a Streamlit app that suggests retention actions.",
+    "details": "Built a leakage-free pipeline on the IBM Telco dataset (7,043 customers): feature engineering, SMOTE applied to training data only, and comparison of Logistic Regression, Random Forest, XGBoost, and LightGBM.\nTuned XGBoost with Bayesian optimisation (Optuna, 30 trials; CV ROC-AUC 0.941), isotonic probability calibration, and an F1-optimised decision threshold. Held-out test performance: ROC-AUC 0.839, recall 0.70, PR-AUC 0.64.\nUsed SHAP for global and per-customer explanations, and built a Streamlit application that turns model drivers (e.g., month-to-month contracts, short tenure) into risk tiers and retention actions for non-technical users."
+  },
+  {
+    "id": "p3",
+    "title": "Predicting HSC Academic Performance from Socio-Demographic and Prior Attainment Data",
+    "year": "2026",
+    "status": "Machine learning project",
+    "event": "Machine learning project",
+    "tech": "Python, scikit-learn, Random Forest, Gradio",
+    "repo": "https://github.com/Jakir-Jannat/HSC-GPA-Prediction",
+    "link": "",
+    "image": "",
+    "summary": "A Random Forest regression model (R² 0.95) that predicts HSC GPA from prior attainment and socio-demographic factors, with an interactive Gradio interface.",
+    "details": "Trained a Random Forest regression pipeline (median/mode imputation, scaling, one-hot encoding) on 2,018 student records with 14 predictors, including SSC GPA, parental education and occupation, and tuition expenditure.\nAchieved RMSE 0.136 and R² 0.95 on a held-out 20% test set (5-point GPA scale), and deployed an interactive Gradio interface for individual predictions."
+  }
+]

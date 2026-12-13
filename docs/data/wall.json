@@ -1,0 +1,47 @@
+[
+  {
+    "id": "w1",
+    "kind": "photo",
+    "title": "Hi, I am Jakir",
+    "caption": "Data science and AI researcher based in Sylhet, Bangladesh.",
+    "image": "/images/jakir.png",
+    "video": "",
+    "link": ""
+  },
+  {
+    "id": "w2",
+    "kind": "project",
+    "title": "EARTHPULSE AI",
+    "caption": "Seasonal climate trend detection for Sylhet, built for the NASA Space Apps Challenge.",
+    "image": "",
+    "video": "",
+    "link": "/projects"
+  },
+  {
+    "id": "w3",
+    "kind": "blog",
+    "title": "What a post can contain",
+    "caption": "Code, math, charts and diagrams in one place.",
+    "image": "",
+    "video": "",
+    "link": "/post?p=welcome-to-the-blog-welcome"
+  },
+  {
+    "id": "w4",
+    "kind": "note",
+    "title": "Trust and calibrated reliance",
+    "caption": "How much should people lean on an AI explanation? That is the question I keep coming back to.",
+    "image": "",
+    "video": "",
+    "link": ""
+  },
+  {
+    "id": "w5",
+    "kind": "note",
+    "title": "Explainable by design",
+    "caption": "A model is only useful if the person using it can understand why it said what it said.",
+    "image": "",
+    "video": "",
+    "link": ""
+  }
+]
