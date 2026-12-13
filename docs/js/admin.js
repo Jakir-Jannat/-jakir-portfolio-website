@@ -72,7 +72,7 @@ const PROFILE = [
 ];
 const KINDS = { photo: 'Photo', video: 'Video', project: 'Project', blog: 'Blog', link: 'Link', note: 'Note' };
 const TABS = [['overview', 'Overview'], ['profile', 'Profile'], ['cv', 'CV (PDF)'], ['wall', 'Wall (About me)'], ['posts', 'Blog posts'], ['projects', 'Projects'], ['research', 'Research'], ['experience', 'Experience'], ['education', 'Education'], ['skills', 'Skills'], ['interests', 'Research interests'], ['messages', 'Messages'], ['media', 'Media library'], ['preview', 'Site preview'], ['account', 'Account']];
-const PAGE_OF = { profile: '/', posts: '/blog', projects: '/projects', research: '/research', experience: '/research', education: '/', skills: '/projects', interests: '/', wall: '/about#wall', messages: '/contact' };
+const PAGE_OF = { profile: '/', posts: '/-jakir-portfolio-website/blog/', projects: '/-jakir-portfolio-website/projects/', research: '/-jakir-portfolio-website/research/', experience: '/-jakir-portfolio-website/research/', education: '/', skills: '/-jakir-portfolio-website/projects/', interests: '/', wall: '/about#wall', messages: '/-jakir-portfolio-website/contact/' };
 const FENCE = '```';
 const TPL = {
   code: `\n${FENCE}python\n# your code\n${FENCE}\n`,
@@ -257,7 +257,7 @@ async function listView(pane, col) {
     ${items.length ? `<ul class="rows">${items.map((r, i) => `<li><div class="t" style="display:flex;gap:12px;align-items:center">${cfg.thumb && cfg.thumb(r) ? `<img class="rthumb" src="${esc(cfg.thumb(r))}" alt="">` : ''}<span style="min-width:0"><b>${esc(cfg.title(r))}</b><span class="muted small">${esc(cfg.sub(r))}</span></span></div>
       <div class="acts">
         ${isPost ? '' : `<button class="btn ghost sm" data-mv="up:${r.id}" aria-label="Move up" ${i === 0 ? 'disabled' : ''}>↑</button><button class="btn ghost sm" data-mv="down:${r.id}" aria-label="Move down" ${i === items.length - 1 ? 'disabled' : ''}>↓</button>`}
-        ${isPost ? `<button class="btn ghost sm" data-pv="/post?p=${encodeURIComponent(r.slug || r.id)}">Preview</button><button class="btn ghost sm" data-dup="${r.id}">Duplicate</button>` : ''}
+        ${isPost ? `<button class="btn ghost sm" data-pv=/-jakir-portfolio-website/post/?p=${encodeURIComponent(r.slug || r.id)}">Preview</button><button class="btn ghost sm" data-dup="${r.id}">Duplicate</button>` : ''}
         <button class="btn ghost sm" data-edit="${r.id}">Edit</button><button class="btn danger sm" data-del="${r.id}">Delete</button></div></li>`).join('')}</ul>`
       : `<p class="empty">Nothing here yet. Use “Add ${cfg.one}” to create the first one.</p>`}`;
   $('#add').onclick = () => formView(pane, col);
@@ -304,7 +304,7 @@ async function formView(pane, col, id, preset) {
       sel.insertAdjacentHTML('beforeend', `<optgroup label="Projects">${pr.map((p) => `<option value="p:${esc(p.id)}">${esc(p.title)}</option>`).join('')}</optgroup><optgroup label="Blog posts">${po.map((p) => `<option value="b:${esc(p.id)}">${esc(p.title)}</option>`).join('')}</optgroup>`);
       sel.onchange = () => {
         const [t, pid] = sel.value.split(':'), set = (k, v) => { f.elements[k].value = v || ''; };
-        if (t === 'p') { const p = pr.find((x) => x.id === pid); if (!p) return; set('kind', 'project'); set('title', p.title); set('caption', p.summary); set('image', p.image); set('link', p.link || p.repo || '/projects'); }
+        if (t === 'p') { const p = pr.find((x) => x.id === pid); if (!p) return; set('kind', 'project'); set('title', p.title); set('caption', p.summary); set('image', p.image); set('link', p.link || p.repo || '/-jakir-portfolio-website/projects/'); }
         if (t === 'b') { const p = po.find((x) => x.id === pid); if (!p) return; set('kind', 'blog'); set('title', p.title); set('caption', p.excerpt); set('image', p.cover); set('link', '/post?p=' + (p.slug || p.id)); }
         f.dispatchEvent(new Event('input', { bubbles: true }));
       };
@@ -357,9 +357,9 @@ async function mediaView(pane) {
 
 async function previewView(pane) {
   const posts = await api('posts');
-  const pages = [['/', 'Home (3D room)'], ['/#about', '3D room: opens the wall'], ['/about', 'About'], ['/about#wall', 'About: the wall'], ['/research', 'Research'], ['/projects', 'Projects'], ['/blog', 'Blog'], ['/contact', 'Contact'], ['/cv.pdf', 'CV (PDF)']];
+  const pages = [['/', 'Home (3D room)'], ['/#about', '3D room: opens the wall'], ['/-jakir-portfolio-website/about/', 'About'], ['/about#wall', 'About: the wall'], ['/-jakir-portfolio-website/research/', 'Research'], ['/-jakir-portfolio-website/projects/', 'Projects'], ['/-jakir-portfolio-website/blog/', 'Blog'], ['/-jakir-portfolio-website/contact/', 'Contact'], ['/cv.pdf', 'CV (PDF)']];
   const opts = pages.map(([p, l]) => `<option value="${p}">${l}</option>`).join('') +
-    (posts.length ? `<optgroup label="Blog posts">${posts.map((p) => `<option value="/post?p=${esc(encodeURIComponent(p.slug || p.id))}">${esc(p.title)}${p.published ? '' : ' (draft)'}</option>`).join('')}</optgroup>` : '');
+    (posts.length ? `<optgroup label="Blog posts">${posts.map((p) => `<option value=/-jakir-portfolio-website/post/?p=${esc(encodeURIComponent(p.slug || p.id))}">${esc(p.title)}${p.published ? '' : ' (draft)'}</option>`).join('')}</optgroup>` : '');
   pane.innerHTML = `<div class="bar"><h2>Site preview</h2><a class="btn ghost sm" id="pvopen" href="${esc(previewPath)}" target="_blank" rel="noopener">Open in new tab</a></div>
     <div class="pvbar">
       <select id="pvsel" aria-label="Page to preview">${opts}</select>

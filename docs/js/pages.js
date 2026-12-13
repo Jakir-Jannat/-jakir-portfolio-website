@@ -7,8 +7,8 @@ const renderers = {
     const lines = String(p.typed || '').split('|').map((s) => s.trim()).filter(Boolean);
     const links = [
       `<a class="btn" href="/cv.pdf?download=1"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>`,
-      `<a class="btn ghost" href="/research">Research</a>`,
-      `<a class="btn ghost" href="/contact">Contact</a>`,
+      `<a class="btn ghost" href=/-jakir-portfolio-website/-jakir-portfolio-website/research/">Research</a>`,
+      `<a class="btn ghost" href=/-jakir-portfolio-website/-jakir-portfolio-website/contact/">Contact</a>`,
     ].filter(Boolean).join('');
     $('main').innerHTML = `
       <div class="wrap">
@@ -124,7 +124,7 @@ const renderers = {
       const q = $('#q').value.toLowerCase();
       const shown = posts.filter((p) => (!cat || p.category === cat) && (!q || (p.title + p.excerpt + p.tags).toLowerCase().includes(q)));
       $('#list').innerHTML = shown.map((p) => `
-        <a class="card" href="/post?p=${encodeURIComponent(p.slug || p.id)}">
+        <a class="card" href=/-jakir-portfolio-website/-jakir-portfolio-website/post/?p=${encodeURIComponent(p.slug || p.id)}">
           ${p.cover ? `<img class="thumb" src="${esc(p.cover)}" alt="" loading="lazy">` : ''}
           <div class="body">
             <div class="meta">${esc([fmtDate(p.date), p.category].filter(Boolean).join(', '))}</div>
@@ -152,7 +152,7 @@ const renderers = {
     $('main').innerHTML = `<div class="progress" id="bar"></div>
       <article class="wrap read">
       <header class="post-head">
-        <p><a href="/blog">Back to blog</a></p>
+        <p><a href=/-jakir-portfolio-website/-jakir-portfolio-website/blog/">Back to blog</a></p>
         <h1 style="margin-top:20px">${esc(post.title)}</h1>
         <div class="meta"><span>${fmtDate(post.date)}</span><span>${readTime(post.content)}</span>${post.category ? `<span>${esc(post.category)}</span>` : ''}${post.published ? '' : '<span class="badge">Draft preview</span>'}</div>
       </header>
@@ -164,7 +164,7 @@ const renderers = {
         <a class="btn ghost sm" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${url}"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
         <a class="btn ghost sm" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?url=${url}&text=${encodeURIComponent(post.title)}"><i class="fa-brands fa-x-twitter"></i> Post</a>
       </div>
-      <nav class="postnav" aria-label="More posts">${older ? `<a href="/post?p=${encodeURIComponent(older.slug || older.id)}"><small>Older</small>${esc(older.title)}</a>` : '<span></span>'}${newer ? `<a class="next" href="/post?p=${encodeURIComponent(newer.slug || newer.id)}"><small>Newer</small>${esc(newer.title)}</a>` : ''}</nav>
+      <nav class="postnav" aria-label="More posts">${older ? `<a href=/-jakir-portfolio-website/-jakir-portfolio-website/post/?p=${encodeURIComponent(older.slug || older.id)}"><small>Older</small>${esc(older.title)}</a>` : '<span></span>'}${newer ? `<a class="next" href=/-jakir-portfolio-website/-jakir-portfolio-website/post/?p=${encodeURIComponent(newer.slug || newer.id)}"><small>Newer</small>${esc(newer.title)}</a>` : ''}</nav>
     </article>`;
     const prose = $('#prose');
     prose.innerHTML = renderMarkdown(post.content);

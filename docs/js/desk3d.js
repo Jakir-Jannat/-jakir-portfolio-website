@@ -1,6 +1,6 @@
 /* A 3D room. You sit in the chair at the desk; the camera looks over your shoulder.
    Click an object and the camera moves to it; the real page appears on the screen. */
-import * as THREE from '/vendor/three.module.js';
+import * as THREE from '/-jakir-portfolio-website/-jakir-portfolio-website/vendor/three.module.js';
 
 (async function main() {
   const canvas = $('#gl'), panel = $('#panel'), frame = $('#frame'), body = document.body, tip = $('#tip');
@@ -10,8 +10,8 @@ import * as THREE from '/vendor/three.module.js';
   const V = (x, y, z) => new THREE.Vector3(x, y, z);
   let current = null, gateOpen = false, mode = 'overview', lampOn = false, hovered = null, ptr = { x: 0, y: 0 };
 
-  const FALLBACK = { projects: '/projects', research: '/research', about: '/about', blog: '/blog', contact: '/contact' };
-  window.__open = (n) => { location.href = FALLBACK[n] || '/about'; };
+  const FALLBACK = { projects: '/-jakir-portfolio-website/projects/', research: '/-jakir-portfolio-website/research/', about: '/-jakir-portfolio-website/about/', blog: '/-jakir-portfolio-website/blog/', contact: '/-jakir-portfolio-website/contact/' };
+  window.__open = (n) => { location.href = FALLBACK[n] || '/-jakir-portfolio-website/about/'; };
   /* ---------- renderer ---------- */
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
@@ -356,10 +356,10 @@ import * as THREE from '/vendor/three.module.js';
 
   /* ---------- panels ---------- */
   const SECTIONS = {
-    projects: { url: '/projects', title: 'projects — ~/jakir', size: 'screen' },
-    research: { url: '/research', title: 'research & experience', size: 'wide' },
-    about: { url: '/about', title: 'about me', size: 'wide' },
-    contact: { url: '/contact', title: 'contact', size: 'narrow' },
+    projects: { url: '/-jakir-portfolio-website/projects/', title: 'projects — ~/jakir', size: 'screen' },
+    research: { url: '/-jakir-portfolio-website/research/', title: 'research & experience', size: 'wide' },
+    about: { url: '/-jakir-portfolio-website/about/', title: 'about me', size: 'wide' },
+    contact: { url: '/-jakir-portfolio-website/contact/', title: 'contact', size: 'narrow' },
   };
   const setRect = (r) => { panel.style.left = `${r.left}px`; panel.style.top = `${r.top}px`; panel.style.width = `${r.width}px`; panel.style.height = `${r.height}px`; };
   const finalRect = (size, start) => {
