@@ -12,7 +12,7 @@ async function api(path, opts = {}) {
   const BASE = '/-jakir-portfolio-website';
   const clean = String(path).split('?')[0].replace(/^\/+|\/+$/g, '');
 
-  const response = await fetch(`${BASE}/-jakir-portfolio-website/-jakir-portfolio-website/data/${clean.startsWith('posts/') ? 'posts' : clean}.json`);
+  const response = await fetch(`${BASE}/-jakir-portfolio-website/data/${clean.startsWith('posts/') ? 'posts' : clean}.json`);
 
   if (!response.ok) {
     throw new Error('Could not load portfolio data: ' + clean);
@@ -34,7 +34,7 @@ function loadScript(src) { return new Promise((res, rej) => { const s = document
 
 const LIBS = {
   fonts: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap',
-  fa: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/-jakir-portfolio-website/-jakir-portfolio-website/css/all.min.css',
+  fa: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/-jakir-portfolio-website/css/all.min.css',
   devicon: 'https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css',
   katexCss: 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css',
   katex: 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js',

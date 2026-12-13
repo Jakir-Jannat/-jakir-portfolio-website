@@ -1,6 +1,6 @@
 /* A 3D room. You sit in the chair at the desk; the camera looks over your shoulder.
    Click an object and the camera moves to it; the real page appears on the screen. */
-import * as THREE from '/-jakir-portfolio-website/-jakir-portfolio-website/vendor/three.module.js';
+import * as THREE from '/-jakir-portfolio-website/vendor/three.module.js';
 
 (async function main() {
   const canvas = $('#gl'), panel = $('#panel'), frame = $('#frame'), body = document.body, tip = $('#tip');
