@@ -4,11 +4,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!--META-->
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/desk.css">
 </head>
-<body data-page="index">
-<main></main>
+<body class="deskpage loading" data-page="desk">
+<a class="skip" href="#menu">Skip to menu</a>
+
+<canvas id="gl" aria-label="A 3D room. You are sitting at your desk. Use the menu to open sections." role="img"></canvas>
+<div class="boot" id="boot"><span>waking up the room…</span></div>
+<div class="tip3d" id="tip" hidden></div>
+
+<header class="topbar">
+  <a class="who" href="/" id="who">Jakir</a>
+  <nav class="links" aria-label="Sections">
+    <button data-open="projects">Projects</button><button data-open="research">Research</button><button data-open="about">About</button><button data-open="blog">Blog</button><button data-open="contact">Contact</button>
+  </nav>
+</header>
+
+<nav class="menu" id="menu" aria-label="Sections (list view)">
+  <p class="menu-hi" id="menuHi"></p>
+  <button data-open="projects"><b>Projects</b><span>What I have built</span></button>
+  <button data-open="research"><b>Research &amp; experience</b><span>Papers and positions</span></button>
+  <button data-open="about"><b>About me</b><span>Interests and education</span></button>
+  <button data-open="blog"><b>Notebook</b><span>Blog and notes</span></button>
+  <button data-open="contact"><b>Contact</b><span>Say hello</span></button>
+  <a href="/cv.pdf" target="_blank" rel="noopener"><b>CV</b><span>PDF download</span></a>
+</nav>
+
+<p class="hint" id="hint">You are sitting at your desk. Look around, then click what glows.</p>
+<div class="corner">
+  <button class="seat" id="seat" type="button" aria-pressed="false">Stand up</button>
+  <a href="/about" class="classic">Classic view</a>
+  <button class="sound" id="sound" type="button" aria-pressed="false">Sound · off</button>
+</div>
+
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden>
+  <div class="panel-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="panel-title" id="panelTitle"></span>
+    <button class="back" id="back" type="button">← Back to the desk</button></div>
+  <div class="panel-body"><iframe id="frame" title="Section" loading="lazy"></iframe><div class="loading" id="loading">loading…</div></div>
+</div>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateT" hidden>
+  <div class="gate-card"><h2 id="gateT">You are opening my notebook.</h2><p>Do you want to go in?</p>
+    <div><button type="button" id="gateNo">Not yet</button><a id="gateYes" href="/blog">Enter</a></div></div>
+</div>
+
+<noscript><p style="position:fixed;inset:auto 0 20px 0;text-align:center;color:#cfd6dd">This room needs JavaScript. <a href="/about" style="color:#7fe3e8">Open the classic view</a>.</p></noscript>
 <script src="/js/common.js"></script>
-<script src="/js/pages.js"></script>
+<script type="module" src="/js/desk3d.js"></script>
 </body>
 </html>
